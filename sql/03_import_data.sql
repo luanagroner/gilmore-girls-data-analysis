@@ -4,7 +4,7 @@
 -- Banco de dados: gilmore_girls
 -- SGBD: MySQL 8.4
 
-USE gilmore_girls
+USE gilmore_girls;
 
 -- Habilitação da importação de arquivos locais
 SET GLOBAL local_infile = ON;
